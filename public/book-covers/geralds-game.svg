@@ -1,0 +1,15 @@
+<svg width="420" height="620" viewBox="0 0 420 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="620" rx="32" fill="#140F1D"/>
+  <rect x="20" y="20" width="380" height="580" rx="24" fill="url(#paint0_linear)" stroke="#FDE68A" stroke-opacity="0.28"/>
+  <path d="M88 140C144 120 188 120 220 140C252 160 268 200 268 260C268 320 252 360 220 380C188 400 144 400 88 380V140Z" stroke="#FFF7ED" stroke-width="4"/>
+  <path d="M88 140C132 158 168 176 196 194C224 212 248 242 268 284" stroke="#FCA5A5" stroke-width="3"/>
+  <text x="86" y="456" fill="#FDE68A" font-family="Arial, sans-serif" font-size="18" letter-spacing="5">STEPHEN KING</text>
+  <text x="84" y="512" fill="#FFF7ED" font-family="Georgia, serif" font-size="56" letter-spacing="4">GERALD'S</text>
+  <text x="84" y="566" fill="#FFF7ED" font-family="Georgia, serif" font-size="56" letter-spacing="4">GAME</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="34" y1="30" x2="382" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7F1D1D"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="420" height="620" viewBox="0 0 420 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="620" rx="32" fill="#101828"/>
+  <rect x="22" y="22" width="376" height="576" rx="24" fill="url(#paint0_linear)" stroke="#94A3B8" stroke-opacity="0.3"/>
+  <circle cx="301" cy="166" r="70" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="301" cy="166" r="34" fill="#F59E0B"/>
+  <path d="M54 466C129.333 392.667 196.333 356 255 356C313.667 356 357 383.333 385 438" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+  <text x="54" y="118" fill="#F8FAFC" font-family="Georgia, serif" font-size="72" letter-spacing="12">ORIGIN</text>
+  <text x="56" y="164" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="22" letter-spacing="7">DAN BROWN</text>
+  <text x="56" y="540" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="18" letter-spacing="5">MYSTERY THRILLER EDITION</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="42" y1="46" x2="376" y2="574" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>

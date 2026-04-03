@@ -1,0 +1,17 @@
+<svg width="420" height="620" viewBox="0 0 420 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="620" rx="32" fill="#180E15"/>
+  <rect x="20" y="20" width="380" height="580" rx="24" fill="url(#paint0_linear)" stroke="#FDBA74" stroke-opacity="0.24"/>
+  <path d="M62 68H358V98H62V68Z" fill="#FDE68A"/>
+  <path d="M62 508H358V538H62V508Z" fill="#FDE68A"/>
+  <path d="M88 170L210 122L332 170V406L210 458L88 406V170Z" fill="#7F1D1D" stroke="#FED7AA" stroke-width="2"/>
+  <text x="104" y="268" fill="#FFF7ED" font-family="Georgia, serif" font-size="62" letter-spacing="6">THE</text>
+  <text x="94" y="334" fill="#FFF7ED" font-family="Georgia, serif" font-size="78" letter-spacing="8">FURY</text>
+  <text x="94" y="112" fill="#451A03" font-family="Arial, sans-serif" font-size="20" letter-spacing="6">ALEX MICHAELIDES</text>
+  <text x="112" y="564" fill="#FED7AA" font-family="Arial, sans-serif" font-size="18" letter-spacing="5">LIMITED COVER PAGE</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="34" y1="28" x2="384" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#991B1B"/>
+      <stop offset="1" stop-color="#2E1065"/>
+    </linearGradient>
+  </defs>
+</svg>
